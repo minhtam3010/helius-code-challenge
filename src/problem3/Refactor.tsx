@@ -34,6 +34,7 @@ const getPriority = (blockchain: any): number => {
   }
 };
 
+// @ts-ignore
 const WalletPage: React.FC<Props> = (props: Props) => {
   // @ts-ignore
   const balances = useWalletBalances();
