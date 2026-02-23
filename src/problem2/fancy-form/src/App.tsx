@@ -284,7 +284,7 @@ function App() {
                       fontFamily: "monospace",
                     }}
                     placeholder="0"
-                    type="number"
+                    // type="number"
                     step="any"
                     inputMode="decimal"
                     onKeyDown={handleKeyDown}
